@@ -123,9 +123,10 @@ Each attention head learns different patterns in the text:
 
 ```
 tiny_llm/
-├── pseet_tiny_llm.ipynb    # Main training notebook with full documentation
-├── requirements.txt        # Libraries needed 
-└── README.md               # This file
+├── pseet_tiny_llm.ipynb       # Main training notebook with full documentation
+├── requirements.txt           # Libraries needed 
+├── tiny_llm_cpu_optimized.pt  # Trained model 
+└── README.md                  # This file
 ```
 
 ## Future Improvements
